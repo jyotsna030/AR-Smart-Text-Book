@@ -1,0 +1,10 @@
+Placeholder for the Human Heart 3D model.
+----------------------------------------
+This file is a placeholder. Replace it with your real model file:
+  - Recommended formats: .fbx, .glb, .gltf
+  - Filename suggestion: Heart.fbx or heart.glb
+
+How to add model:
+1. Copy your Heart.fbx into Assets/Models/
+2. In Unity, select the model and create a Prefab (drag model into Assets/Resources or Prefabs folder).
+3. Attach the prefab as a child of the ImageTarget in the scene.
